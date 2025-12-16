@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/steps-app/static/css/main.b4342cd1.css",
+    "main.js": "/steps-app/static/js/main.c99687fa.js",
+    "index.html": "/steps-app/index.html",
+    "main.b4342cd1.css.map": "/steps-app/static/css/main.b4342cd1.css.map",
+    "main.c99687fa.js.map": "/steps-app/static/js/main.c99687fa.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b4342cd1.css",
+    "static/js/main.c99687fa.js"
+  ]
+}
